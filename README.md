@@ -58,3 +58,4 @@ erDiagram
     TYMY ||--o{ ZAPASY : "hraje venku (1:N)"
     HRACI ||--o{ HRACI_ZAPASY : "nastupuje (1:N)"
     ZAPASY ||--o{ HRACI_ZAPASY : "obsahuje statistiky (1:N)"
+    TYMY ||--o{ SOUTZE : "ma (M:N)" 
